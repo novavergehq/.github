@@ -1,5 +1,9 @@
 # Novaverge organization — Agent instructions
 
+## Company-wide engineering alignment
+
+Apply the approved company-wide engineering standards through authorized internal access; this public repository must not include private document links, internal repository pointers, infrastructure identifiers or operational evidence. Engineering governance is independent of any execution platform. Manual execution only; schedulers remain disabled. One Development Gate and one coordinated active PR per repository; Jenkins is primary qualification where applicable, with existing required checks and independent review retained. Do not create competing CI, release or task mechanisms.
+
 This public repository contains the organization profile and shared public-safe metadata. It is not a product runtime, private task register, release authority or universal assistant-instruction mechanism.
 
 Maintain accurate public-facing content and concise repository metadata.
