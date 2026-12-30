@@ -11,3 +11,7 @@ Maintain accurate public-facing content and concise repository metadata.
 **One task, one accountable owner, end-to-end delivery.** Resume the authorized assignment, check exact source and applicable guidance, implement a bounded change, test, correct and publish through the existing review path. Verify the exact result and record evidence, unfinished work and the next action in the approved work system. Apply only relevant existing controls; route real blockers to their accountable owners and continue eligible work. Reconcile uncertain effects before retrying. Do not declare closure before applicable acceptance.
 
 Do not publish credentials, internal infrastructure identifiers, private repository or document references, operational evidence, confidential architecture, customer information or internal permissions. Do not weaken protection, rewrite history, delete evidence, incur unapproved spend or deploy without applicable authority. Repository-local guidance and required independent review remain separate. No new scheduler, task system or broad approval requirement.
+
+## Standards inheritance
+
+Use the central Engineering knowledge index through authorized internal access: Governance, Standards, Delivery and Operations. This file defines repository-specific application only, not a separate standards master. Apply relevant controls according to actual scope; preserve mandatory checks. The coordinated central candidate is not effective merged policy until accepted. Preserve existing confidentiality and publication boundaries.
