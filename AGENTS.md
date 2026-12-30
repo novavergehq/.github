@@ -15,3 +15,5 @@ Do not publish credentials, internal infrastructure identifiers, private reposit
 ## Standards inheritance
 
 Use the central Engineering knowledge index through authorized internal access: Governance, Standards, Delivery and Operations. This file defines repository-specific application only, not a separate standards master. Apply relevant controls according to actual scope; preserve mandatory checks. The coordinated central candidate is not effective merged policy until accepted. Preserve existing confidentiality and publication boundaries.
+
+Apply DVDA (Develop, Verify, Deliver, Automate) from central Engineering guidance. Deliver the actual admitted outcome; extend existing owning test suites before creating files, preserve unique coverage and avoid repeated unchanged checks. README and AGENTS are default documentation entry points; retain necessary maintained technical content and machine consumers. Verify dependencies, custody and recovery before retirement. Automation remains manually invoked under existing authority.
