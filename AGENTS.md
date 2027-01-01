@@ -2,6 +2,8 @@
 
 ## Company-wide engineering alignment
 
+Current Founder direction: GitHub is the sole authoritative documentation and engineering source. Use the internal documentation master and operational engineering entry point through authorized access; historical external document references are provenance only. Do not publish internal links or substitute unverified controls.
+
 Apply the approved company-wide engineering standards through authorized internal access; this public repository must not include private document links, internal repository pointers, infrastructure identifiers or operational evidence. Engineering governance is independent of any execution platform. Manual execution only; schedulers remain disabled. One Development Gate and one coordinated active PR per repository; Jenkins is primary qualification where applicable, with existing required checks and independent review retained. Do not create competing CI, release or task mechanisms.
 
 This public repository contains the organization profile and shared public-safe metadata. It is not a product runtime, private task register, release authority or universal assistant-instruction mechanism.
